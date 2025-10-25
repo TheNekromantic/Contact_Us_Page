@@ -1,0 +1,46 @@
+body {
+  background-color: black;
+}
+.form-container {
+  display: block;
+  margin: 0 auto;
+  background-color: navy;
+  border-radius: 10px;
+  padding: 2px;
+  width: 75%;
+}
+h2 {
+  text-align: center;
+  color: lightblue;
+}
+label {
+  display: block;
+  margin: 0 auto;
+  color: lightblue;
+  text-align: center;
+
+}
+input {
+  width: 200px;
+  padding: 3px;
+  margin: 0 auto;
+  margin-bottom: 5px;
+  display: block;
+  
+}
+textarea {
+  width: 200px;
+  padding: 3px;
+  margin: 0 auto;
+  margin-bottom: 5px;
+  display: block;
+}
+button {
+  display: block;
+  margin: 0 auto;
+  background-color: lightblue;
+  font-size: 16px;
+}
+button:hover {
+  background-color: lime;
+}
